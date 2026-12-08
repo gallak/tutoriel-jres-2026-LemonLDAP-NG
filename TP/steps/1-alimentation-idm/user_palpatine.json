@@ -1,0 +1,30 @@
+{
+  "attrs": {
+    "user": {
+      "cn": "Sheev Palpatine",
+      "sn": "Palpatine",
+      "initials": "P",
+      "description": "Empereur à ses heures ...",
+      "uid": "palpatine",
+      "givenName": "Sheev",
+      "userPassword": "palpatine",
+      "displayName": "Palpatine Sheev",
+      "o": "SITH"
+      },
+    "mailAccount":{
+      "mail": "palpatine@jres.tuto"
+      },
+    "supannAccount":{
+      "supannEntiteAffectationPrincipale": "EMPIRE",
+      "supannEntiteAffectation": ["EMPIRE"],
+      "supannTypeEntiteAffectation": ["{SUPANN}S238"]
+      },
+    "userRoles": {
+      "groupsMembership": [ "cn=humain,ou=groups,dc=jres,dc=tuto"]
+      },
+    "personalInfo":{
+      "fdNickName": ["Dark sidious" ]
+    }
+  }
+}
+

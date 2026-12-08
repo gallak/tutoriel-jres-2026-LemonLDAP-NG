@@ -1,0 +1,13 @@
+authentication: "LDAP"
+userDB: "LDAP"
+passwordDB: "LDAP"
+ldapServer: 'ldap://ldap.jres.tuto'
+managerDn: 'cn=admin,dc=jres,dc=tuto'
+managerPassword: 'ldapadminpwd'
+ldapBase: 'ou=people,dc=jres,dc=tuto'
+ldapGroupAttributeName: 'member'
+ldapGroupAttributeNameGroup: 'dn'
+ldapGroupAttributeNameSearch: 'cn'
+ldapGroupAttributeNameUser: "dn"
+ldapGroupBase: "ou=groups,dc=jres,dc=tuto"
+ldapGroupObjectClass: "groupOfNames"

@@ -1,0 +1,37 @@
+
+# construction de l'image
+antoine@blocnote:~/Documents/JRES/demo$ docker build -t docker-ldap-fd:test .
+[+] Building 8.0s (16/16) FINISHED                                                                                                                       docker:default
+                                                                                                  7.0s
+
+# purge du cahce de consteuction
+
+antoine@blocnote:~/Documents/JRES/demo$ docker builder prune
+WARNING! This will remove all dangling build cache. Are you sure you want to continue? [y/N] y
+
+# liste des images
+
+antoine@blocnote:~/Documents/JRES/demo$ docker images
+                                                                                                                                                    i Info →   U  In Use
+IMAGE                 ID             DISK USAGE   CONTENT SIZE   EXTRA
+docker-ldap-fd:test   660e9b2665cc        558MB          138MB        
+antoine@blocnote:~/Documents/JRES/demo$ docker run -it  --env-file ./environnement  --rm -d --name ldap docker-ldap-fd:test 
+
+
+antoine@blocnote:~/Documents/JRES/demo$ docker run -it  --env-file ./environnement  --rm --name ldap docker-ldap-fd:test 
+
+
+
+
+
+
+
+ldapadd -x -h ldap://127.0.0.1:389 -D cn=admin,dc=jres,dc=toto -w ldapadminpwd -f  /root/auto-install/ldap-conf-init.ldif
+
+
+
+sudo docker run -d --name lemonldap-ng -e SSODOMAIN=example.com -e LOGLEVEL=debug -v mycustomparams.yaml:/tmp/llng_config_custom.yaml -p 80:80 lemonldapng/lemonldap-ng:latest
+
+
+
+

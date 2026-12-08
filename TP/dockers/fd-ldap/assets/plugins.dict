@@ -1,0 +1,12 @@
+personal;apt;fusiondirectory-plugin-personal|fusiondirectory-plugin-personal-schema;personal-fd.schema|personal-fd-conf.schema
+posix;apt;fusiondirectory-plugin-posix;
+supann;apt;fusiondirectory-plugin-supann|fusiondirectory-plugin-supann-schema;internet2.schema|supann-2019-11-22.schema|fdFranceConnect.schema|supann-fd-conf.schema|eduperson.schema
+public-forms;apt;fusiondirectory-plugin-public-forms|fusiondirectory-plugin-public-forms-schema;public-forms-fd-conf.schema|public-forms-fd.schema
+invitations;apt;fusiondirectory-plugin-invitations|fusiondirectory-plugin-invitations-schema;invitations-fd-conf.schema|invitations-fd.schema
+dsa;apt;fusiondirectory-plugin-dsa|fusiondirectory-plugin-dsa-schema;dsa-fd-conf.schema
+webservice;apt;fusiondirectory-plugin-webservice|fusiondirectory-plugin-webservice-schema;webservice-fd-conf.schema
+audit;apt;fusiondirectory-plugin-audit|fusiondirectory-plugin-audit-schema;audit-fd-conf.schema|audit-fd.schema
+mail;apt;fusiondirectory-plugin-mail|fusiondirectory-plugin-mail-schema;mail-fd-conf.schema|mail-fd.schema
+ldapdump;apt;fusiondirectory-plugin-ldapdump
+ldapmanager;apt;fusiondirectory-plugin-ldapmanager
+

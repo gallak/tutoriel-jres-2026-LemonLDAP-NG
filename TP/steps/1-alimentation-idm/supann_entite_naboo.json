@@ -1,0 +1,13 @@
+{
+  "attrs": {
+    "entite": {
+      "ou": "NABOO",
+      "description": "Peuple naboo",
+      "postalAddress": "Planète NABOO",
+      "supannTypeEntite": "{SUPANN}S238",
+      "supannCodeEntiteParent": ["ALLIANCE"],
+      "supannCodeEntite": "NABOO"
+    }
+  },
+  "template": ""
+}

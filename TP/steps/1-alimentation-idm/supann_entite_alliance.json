@@ -1,0 +1,12 @@
+{
+  "attrs": {
+    "entite": {
+      "ou": "ALLIANCE",
+      "description": "Alliance des peuples contre l'empire",
+      "postalAddress": "Système d'AGOBA",
+      "supannTypeEntite": "{SUPANN}S238",
+      "supannCodeEntite": "ALLIANCE"
+    }
+  },
+  "template": ""
+}

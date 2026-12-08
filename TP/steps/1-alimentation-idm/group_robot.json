@@ -1,0 +1,14 @@
+{
+  "attrs": {
+    "ogroup": {
+      "cn": "robot",
+      "description": "robot est mécanique associées",
+      "gosaGroupObjects": "[U]",
+      "owner": "",
+      "member": [
+        "uid=r2d2,ou=people,dc=jres,dc=tuto",
+        "uid=c3po,ou=people,dc=jres,dc=tuto"
+        ]
+      }
+   }
+}

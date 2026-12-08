@@ -1,0 +1,17 @@
+{
+  "attrs": {
+    "ogroup": {
+      "cn": "humain",
+      "description": "Tous les humains",
+      "gosaGroupObjects": "[U]",
+      "owner": "",
+      "member": [
+        "uid=luke,ou=people,dc=jres,dc=tuto",
+        "uid=okenobi,ou=people,dc=jres,dc=tuto",
+        "uid=leia,ou=people,dc=jres,dc=tuto",
+        "uid=palpatine,ou=people,dc=jres,dc=tuto",
+        "uid=vador,ou=people,dc=jres,dc=tuto"
+        ]
+      }
+   }
+}

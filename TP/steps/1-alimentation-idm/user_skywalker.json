@@ -1,0 +1,26 @@
+{
+  "attrs": {
+    "user": {
+      "sn": "Skywalker",
+      "uid": "luke",
+      "givenName": "Luke",
+      "description": "Le fils de son père",
+      "userPassword": "luke"
+      },
+    "mailAccount":{
+      "mail": "luke@jres.tuto"
+      },
+    "supannAccount":{
+      "supannEntiteAffectationPrincipale": "ALLIANCE",
+      "supannEntiteAffectation": ["ALLIANCE"],
+      "supannTypeEntiteAffectation": ["{SUPANN}S238"]
+      },
+    "userRoles": {
+      "groupsMembership": [ "cn=humain,ou=groups,dc=jres,dc=tuto"]
+      },
+    "personalInfo":{
+      "fdNickName": ["luke" ]
+    }
+  }
+}
+

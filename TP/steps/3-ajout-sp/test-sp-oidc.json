@@ -1,0 +1,39 @@
+{
+  "confKey": "test-sp-oidc",
+  "clientId": "test-sp",
+  "redirectUris": ["https://test-sp.jres.tuto/oidc/redirect_uri"],
+  "exportedVars": {
+    "email":"key_mail",
+    "groups":"groups",
+    "name":"key_cn",
+    "sn":"key_sn",
+    "description":"key_description",
+    "givenName":"key_givenName",
+    "preferred_username":"key_uid",
+    "supannEntiteAffectation":"key_supannEntiteAffectation"
+  },
+  "options": {
+    "logoutBypassConfirm": 0,
+    "clientSecret": "ChutCestUnSecret",
+    "allowOffline": 0,
+    "accessTokenSignAlg": "RS256",
+    "userInfoSignAlg": "",
+    "accessTokenJWT": 0,
+    "accessTokenClaims": 0,
+    "IDTokenSignAlg": "RS256",
+    "refreshToken": 0,
+    "public": 0,
+    "logoutType": "front",
+    "IDTokenForceClaims": 0,
+    "requirePKCE": 0,
+    "redirectUris": ["https://test-sp.jres.tuto/oidc/redirect_uri"],
+    "bypassConsent": 1,
+    "logoutSessionRequired": 0,
+    "clientId": "test-sp",
+    "userIDAttr": "key_uid",
+    "comment": "Relay party de test"
+  },
+  "extraClaims": {
+    "authn_info":"groups sn description givenName supannEntiteAffectation"
+  }
+}

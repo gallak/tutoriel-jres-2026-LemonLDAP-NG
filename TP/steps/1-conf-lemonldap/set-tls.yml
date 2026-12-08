@@ -1,0 +1,4 @@
+---
+  "sameSite" : "Strict"
+  "securedCookie" : "1"
+  "portal" : "https://auth.jres.tuto/"

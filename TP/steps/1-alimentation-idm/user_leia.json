@@ -1,0 +1,26 @@
+{
+  "attrs": {
+    "user": {
+      "sn": "Leia",
+      "uid": "leia",
+      "givenName": "Princesse",
+      "description": "La soeur du frère",
+      "userPassword": "leia"
+      },
+    "mailAccount":{
+      "mail": "leia@jres.tuto"
+      },
+    "supannAccount":{
+      "supannEntiteAffectationPrincipale": "ALLIANCE",
+      "supannEntiteAffectation": ["ALLIANCE"],
+      "supannTypeEntiteAffectation": ["{SUPANN}S238"]
+      },
+    "userRoles": {
+      "groupsMembership": [ "cn=humain,ou=groups,dc=jres,dc=tuto"]
+      },
+    "personalInfo":{
+      "fdNickName": ["leia" ]
+    }
+  }
+}
+

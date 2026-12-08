@@ -1,0 +1,26 @@
+{
+  "attrs": {
+    "user": {
+      "sn": "Kenobi",
+      "uid": "obiwan",
+      "givenName": "Obi-wan",
+      "description": "Le presque dernier Jedi",
+      "userPassword": "kenobi"
+      },
+    "mailAccount":{
+      "mail": "obiwan@jres.tuto"
+      },
+    "supannAccount":{
+      "supannEntiteAffectationPrincipale": "ALLIANCE",
+      "supannEntiteAffectation": ["ALLIANCE"],
+      "supannTypeEntiteAffectation": ["{SUPANN}S238"]
+      },
+    "userRoles": {
+      "groupsMembership": [ "cn=humain,ou=groups,dc=jres,dc=tuto"]
+      },
+    "personalInfo":{
+      "fdNickName": ["ben" ]
+    }
+  }
+}
+

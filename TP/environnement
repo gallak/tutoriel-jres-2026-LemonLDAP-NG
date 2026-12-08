@@ -1,0 +1,42 @@
+#DOCKER_HOST="unix://$XDG_RUNTIME_DIR/docker.sock"
+
+# Variable LDAP
+URL='ldap://127.0.0.1 ldapi:///'
+CONF_DIR="/etc/ldap/slapd.d/"
+DB_DIR="/var/lib/ldap"
+DEBUG_LEVEL=256
+LDAP_ADMINPWD=ldapadminpwd
+LDAP_DOMAIN=jres.tuto
+LDAP_ROOT="dc=jres,dc=tuto"
+LDAP_ORGANIZATION=JRES
+LDAP_DC=jres
+
+
+# Variable Fusion
+FD_PLUGINS="mail personal supann webservice"
+FD_CONF="/etc/fusiondirectory/fusiondirectory.conf"
+FD_ADMIN_LOGIN="fd-admin"
+# le mdp est aussi fd-admin
+FD_ADMIN_PASS="e1NTSEF9ZjlHRVcvUHRiSTNZdGZ2ckxab0xoalZZS3FuTGF6NG4="
+FD_LDAP_URI="ldap://127.0.0.1:389"
+FD_SSL=TRUE
+FD_AUTO_INSTALL=YES
+FD_HOSTNAME=comptes.jres.tuto
+
+#LEMONLDAP
+
+SSODOMAIN=jres.tuto
+LOGLEVEL=debug
+FASTCGI_LISTEN_PORT=9000
+PROXY_RANGE=10.10.10.0/24
+PRESERVEFILES="/etc/lemonldap-ng /var/lib/lemonldap-ng/conf"
+PORTAL_HOSTNAME=auth.jres.tuto
+MANAGER_HOSTNAME=manager.jres.tuto
+HANDLER_HOSTNAME=reload.jres.tuto
+TEST1_HOSTNAME=test1.jres.tuto
+TEST2_HOSTNAME=test2.jres.tuto
+PUID=1000
+PGID=1000
+TZ=Europe/Paris
+PORT="80"
+IPV4_ONLY=true

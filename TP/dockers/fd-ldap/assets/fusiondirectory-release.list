@@ -1,0 +1,13 @@
+#fusiondirectory repository
+deb [signed-by=/usr/share/keyrings/FD-archive-key] https://public.fusiondirectory.org/debian/bullseye-fusiondirectory-release/ bullseye main
+
+#fusiondirectory tools
+deb [signed-by=/usr/share/keyrings/FD-archive-key] https://public.fusiondirectory.org/debian/fusiondirectory-tools/ bullseye main
+
+#fusiondirectory integrator
+deb [signed-by=/usr/share/keyrings/FD-archive-key] https://public.fusiondirectory.org/debian/fusiondirectory-integrator/ bullseye main
+
+deb [signed-by=/usr/share/keyrings/FD-archive-key] https://public.fusiondirectory.org/debian/fusiondirectory-external-libraries bullseye main
+
+#deb [signed-by=/usr/share/keyrings/FD-archive-key] https://public.fusiondirectory.org/debian/bullseye-fusiondirectory-orchestrator/ bullseye main
+

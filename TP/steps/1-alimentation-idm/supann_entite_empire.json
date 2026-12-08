@@ -1,0 +1,12 @@
+{
+  "attrs": {
+    "entite": {
+      "ou": "EMPIRE",
+      "description": "Empire intergalactique",
+      "postalAddress": "Corucent",
+      "supannTypeEntite": "{SUPANN}S238",
+      "supannCodeEntite": "EMPIRE"
+    }
+  },
+  "template": ""
+}

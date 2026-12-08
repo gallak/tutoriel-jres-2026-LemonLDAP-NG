@@ -1,0 +1,13 @@
+{
+  "attrs": {
+    "entite": {
+      "ou": "EWOKS",
+      "description": "Peuple des ewoks",
+      "postalAddress": "Lune Forestiere",
+      "supannTypeEntite": "{SUPANN}S238",
+      "supannCodeEntite": "EWOKS",
+      "supannCodeEntiteParent": ["ALLIANCE"]
+    }
+  },
+  "template": ""
+}

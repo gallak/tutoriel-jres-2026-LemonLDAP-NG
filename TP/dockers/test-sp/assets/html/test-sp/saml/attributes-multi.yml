@@ -1,0 +1,397 @@
+displayName:
+  "info": "Nom complet d'affichage (peut contenir des accents) : prénom d'usage suivi du nom d'usage séparé par un espace."
+  "valuation" : "monovalué"
+  "Disponibilité" : "internet et externe"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/displayName
+
+eduPersonEntitlement:
+  "info": "Catégorie des personnes pour des outils externes"
+  "valuation" : "multivalué"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/federation/documentation/generale/attribut-edupersonentitlement
+
+eduPersonPrimaryAffiliation:
+  "info": "Cet attribut DOIT contenir la valeur du eduPersonAffiliation considérée comme représentative du statut principal de la personne. Elle contient employee ou member"
+  "valuation" : "monovalue"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/edupersonprimaryaffiliation
+
+eduPersonPrimaryOrgUnitDN:
+  "info": "Désigne les objets représentant les entités d'affectation de la personne dans l'annuaire."
+  "valuation" : "monovalué"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/edupersonprimaryorgunitdn
+eduPersonPrincipalNamePrior:
+  "info": "contient la liste des valeurs de l'attribut eduPersonPrincipalName précédemment attribuées à la personne."
+  "valuation" : "multivalué"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/edupersonprincipalnameprior
+
+eduPersonScopedAffiliation:
+  "info": "Cet attribut reprend la valeur de l'attribut eduPersonAffiliation auxquel on rajoute le domaine inrae.fr "
+  "valuation" : "multivalué"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://wiki.refeds.org/display/STAN/eduPerson+%28202208%29+v4.4.0#eduPerson(202208)v4.4.0-eduPersonScopedAffiliation
+
+o:
+  "info": "Contient le nom de l'organisation à laquelle appartient l'objet courant."
+  "valuation" : "monovalué"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/sn
+
+schacHomeOrganization:
+  "info": "correspond à l'identifiant de l'organisme d'appartenance d'un utilisateur. "
+  "valuation" : "monovalué"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://help.switch.ch/aai/support/documents/attributes/schachomeorganization/
+
+schacHomeOrganizationType:
+  "info": "Type de l'organisme d'appartenance d'un utilisateur."
+  "valuation" : "monovalué"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://help.switch.ch/aai/support/documents/attributes/schachomeorganizationtype/
+sn:
+  "info": "Nom d'usage de la personne. DOIT contenir le nom d'usage (sans le prénom). Tous caractères avec signes diacritiques. Première lettre en majuscule. PEUT contenir des caractères non-latins si le nom est d'origine étrangère."
+  "valuation" : "monovalué"
+  "Disponibilité" : "interne et externe"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    -  https://services.renater.fr/documentation/supann/courant/recommandations/attributs/sn
+
+supannAliasLogin:
+  "info": "Alias de connexion"
+  "valuation" : "monovalué"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/supannaliaslogin
+
+supannAutreMail:
+  "info": "autre(s) adresse(s) de courrier électronique"
+  "valuation" : "monovalué"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/supannautremail
+
+supannCivilite:
+  "info": "Civilité d'une personne : Mme. ou M."
+  "valuation" : "monovalué"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/supanncivilite
+
+supannEntiteAffectationPrincipale:
+  "info": "Représente l'entité d'affectation considérée comme principale de la personne dans l'établissement. c'est généralement le CODIC de l'unité"
+  "valuation" : "monovalué"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/supannentiteaffectationprincipale
+
+cn:
+  "info": "Nom complet sans accent d'une personne, identifiant d'un groupe"
+  "valuation" : "Monovalue"
+  "dispo" : "interne et externe"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/cn
+  "icon" : "flash"
+  "type" : "warning"
+
+mail:
+  "info": "adresse mail"
+  "valuation" : "Monovalue"
+  "dispo" : "interne et externe"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/mail
+  "icon" : "flash"
+  "type" : "warning"
+
+email:
+  "info": "adresse mail"
+  "valuation" : "Monovalue"
+  "dispo" : "interne et externe"
+  "icon" : "flash"
+  "type" : "warning"
+
+remote_user:
+  "info": "Identifiant de l'utilisateur mis dans l'entête REMOTE_USER"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+NAME_ID:
+  "info": "Identifiant de l'utilisateur mis dans l'entête name_id de l'assertion SAML'"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+auth_type:
+  "info": "Identifiant de l'utilisateur mis dans l'entête name_id de l'assertion SAML'"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+eduPersonPrincipalName:
+  "info": "identifiant globalement unique pour une personne, composé de deux parties séparées par un “@”: celle de gauche identifie la personne au sein d'un établissement, et celle de droite identifie cet établissement"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "interne et externe"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/edupersonprincipalname
+
+supannEtablissement:
+  "info": "Code de l'établissement, le numéro de SIRET est la valeur indiquée, c'est généralement le SIRET"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/supannetablissement
+
+uid:
+  "info": "Identifiant de l'utilisateur (login de connexion)"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "interne et externe"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/uid
+
+
+givenName:
+  "info": "DOIT contenir le prénom d'usage. Tous caractères avec signes diacritiques. PEUT contenir des caractères non-latins si le prénom est d'origine étrangère."
+  "valuation" : "Monovalue"
+  "Disponibilité" : "interne et externe"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/givenname
+
+sn:
+  "info": "Nom d'usage de la personne. DOIT contenir le nom d'usage (sans le prénom). Tous caractères avec signes diacritiques. Première lettre en majuscule. PEUT contenir des caractères non-latins si le nom est d'origine étrangère."
+  "valuation" : "Monovalue"
+  "Disponibilité" : "interne et externe"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/sn
+
+supannEntiteAffectation:
+  "info": "Chaque valeur de cet attribut contient un code local représentant une entité d'affectation de la personne dans l'établissement"
+  "valuation" : "Multivalue"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/supannentiteaffectation
+
+eduPersonAffiliation:
+  "info": "Cet attribut contient une liste de valeurs définissant le ou les statut(s) de l'utilisateur dans l'établissement. Une personne peut disposer des valeurs suivantes: employee : tout personnel rémunéré par l'établissement, quelque soit son activité; member : personne inscrite dans la (les) base(s) des personnels"
+  "valuation" : "Multivalué"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/edupersonaffiliation
+
+supannRefId:
+  "info": "Chaque valeur de cet attribut étiqueté contient un identifiant référençant de manière unique l'objet courant dans une base, application ou brique de SI externe à l'annuaire."
+  "valuation" : "Multivalue"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/supannrefid
+
+eduPersonUniqueId:
+  "info": "identifiant opaque et pérenne globalement unique pour une personne, composé de deux parties séparées par un “@”: celle de gauche identifie la personne de manière opaque au sein d'un établissement, et celle de droite identifie cet établissement."
+  "valuation" : "Monovalue"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/edupersonuniqueid
+
+supannEmpId:
+  "info": "identifiant opaque et pérenne globalement unique pour une personne"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/supannEmpId
+
+ou:
+  "info": "Unité Organisationnelle d'appartenance de l'utilisateur"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/ou
+
+eduPersonOrcid:
+  "info": "Identifiant ORC, identifiant numérique persistent pour les chercheurs"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://orcid.org/
+
+eduPersonTargetedID:
+  "info": "Identifiant de personne ciblé, opaque, pérenne et non-réattribuable"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "interne"
+  "icon" : "flash"
+  "type" : "warning"
+  "url" :
+    - https://services.renater.fr/documentation/supann/courant/recommandations/attributs/edupersontargetedid
+
+preferred_username:
+  "info": "Nom court que l'applicaion va utiliser pour faire référence à l'utilisateur. L'application ne doit pas considérer que cet attribut est un identifiant unique. C'est le champ sub qui joue ce rôle"
+  "valuation": "Monovalue"
+  "icon" : "flash"
+  "type" : "warning"
+
+name:
+  "info": "Champ relatif à l'Open ID Connect contenant le nom et prénom"
+  "valuation": "Monovalue"
+  "icon" : "flash"
+  "type" : "warning"
+
+ASSERTION_ID:
+  "info": "Identifiant de l'utilisateur mis dans l'entête name_id de l'assertion SAML'"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+sub:
+  "info": "Identifiant unique de l'utilisateur utilisé pour les échanges OIDC"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+access_token:
+  "info": "Access token généré par le fournisseur OIDC pour le flux OIDC"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+access_token_expires:
+  "info": "Date d'expiration de l'access token en nombre de secondes depuis 1970-01-01T00:00:00Z"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+acr:
+  "info": "Niveau d'acréditation de l'utilisateur"
+  "valuation" : "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+at_hash:
+  "info": "Valeur hashé de l'access token"
+  "valuation": "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+aud:
+  "info": "Audience cible pour l'ID token en question. Le client_id de l'application doit être inclu ainsi que les identifiants des autres applications concernées"
+  "valuation": "Multivalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+auth_time:
+  "info": "Date à laquelle l'utilisateur c'est authentifié sur le portail INRAE"
+  "valuation": "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+azp:
+  "info": "Client_id de l'application pour laquelle l'ID token en question a été créé"
+  "valuation": "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+exp:
+  "info": "Date d'expiration de l'ID Token"
+  "valuation": "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+iat:
+  "info": "Date à laquelle le Json Web Token a été créé en secondes depuis 1970-01-01T00:00:00Z"
+  "valuation": "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+iss:
+  "info": "URL du fournisseur d'identité OIDC qui a émis l'ID token en question"
+  "valuation": "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+nonce:
+  "info": "Chaine de caractère associée à la session de l'utilisateur avec l'ID token pour éviter les attaques par rejeu. Les applications doivent vérifier que cette valeur est égale à celle générée lors de la requête d'authentification envoyée au fournisseur OIDC"
+  "valuation": "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"
+
+sid:
+  "info": "Session ID. Chaine de caractère identifiant la session"
+  "valuation": "Monovalue"
+  "Disponibilité" : "session"
+  "icon" : "flash"
+  "type" : "warning"

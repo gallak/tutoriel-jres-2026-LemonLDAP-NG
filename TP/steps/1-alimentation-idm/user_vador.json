@@ -1,0 +1,30 @@
+{
+  "attrs": {
+    "user": {
+      "cn": "Dark Vador",
+      "sn": "Vador",
+      "givenName": "Dark",
+      "initials": "DV",
+      "description": "La cigarette c'est mal !",
+      "uid": "vador",
+      "userPassword": "vador",
+      "displayName": "Vador Dark",
+      "o": "SITH"
+      },
+    "mailAccount":{
+      "mail": "vador@jres.tuto"
+      },
+    "supannAccount":{
+      "supannEntiteAffectationPrincipale": "EMPIRE",
+      "supannEntiteAffectation": ["EMPIRE"],
+      "supannTypeEntiteAffectation": ["{SUPANN}S238"]
+      },
+    "userRoles": {
+      "groupsMembership": [ "cn=humain,ou=groups,dc=jres,dc=tuto"]
+      },
+    "personalInfo":{
+      "fdNickName": ["vador" ]
+    }
+  }
+}
+

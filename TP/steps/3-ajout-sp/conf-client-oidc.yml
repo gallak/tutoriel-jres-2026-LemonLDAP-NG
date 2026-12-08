@@ -1,0 +1,12 @@
+---
+  oidcRPMetaDataExportedVars:
+    test-sp:
+      email: "mail"
+      name: "cn"
+      preferred_username: "uid"
+  oidcRPMetaDataOptions:
+    test-sp:
+      oidcRPMetaDataOptionsClientID: "test-sp"
+      oidcRPMetaDataOptionsClientSecret: "ChutCestUnSecret"
+      oidcRPMetaDataOptionsRedirectUris: "http://test-sp.jres.tuto/oidc/redirect_uri"
+

@@ -1,0 +1,173 @@
+services:
+  traefik:
+    image: traefik:v3.7.12
+    env_file: ./environnement
+    container_name: traefik
+    restart: unless-stopped
+    command:
+      - "--api.dashboard=true"
+      - "--api.insecure=true"
+      - "--providers.docker=true"
+      - "--providers.docker.exposedbydefault=false"
+      - "--entrypoints.web.address=:80"
+      - "--entrypoints.web.http.redirections.entrypoint.to=websecure"
+      - "--entrypoints.web.http.redirections.entrypoint.scheme=https"
+      - "--entrypoints.web.http.redirections.entrypoint.permanent=true"
+      - "--entrypoints.websecure.address=:443"
+      - "--entrypoints.websecure.http.tls=true"
+      - "--providers.file.filename=/dynamic/tls.yaml"
+      - "--accesslog=true"
+      - "--log=true"
+      - "--log.level=DEBUG"
+      - "--serversTransport.insecureSkipVerify=true"
+    ports:
+      - "80:80"
+      - "443:443"
+      - "8080:8080"
+    volumes:
+      - ${XDG_RUNTIME_DIR}/docker.sock:/var/run/docker.sock:ro
+#      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ./data/traefik/certs:/certs:ro
+      - ./data/traefik/dynamic:/dynamic:ro
+    labels:
+      # Enable self‑routing
+      - "traefik.enable=true"
+
+      # Dashboard router
+      - "traefik.http.routers.dashboard.rule=Host(`traefik.jres.tuto`)"
+      - "traefik.http.routers.dashboard.entrypoints=websecure"
+      - "traefik.http.routers.dashboard.service=api@internal"
+      - "traefik.http.routers.dashboard.tls=true"
+
+      # Basic‑auth middleware
+      - "traefik.http.middlewares.dashboard-auth.basicauth.users=admin:$$apr1$$m23MEa1D$$PBGIqaqdxOvBrMLpFYbWv0"
+      - "traefik.http.routers.dashboard.middlewares=dashboard-auth@docker"
+    networks:
+      traefik-public:
+        ipv4_address: 10.10.10.40
+
+
+  idm:
+    env_file: ./environnement
+    container_name: idm
+    image: docker-fd-ldap:demo
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.idm.rule=Host(`comptes.jres.tuto`)"
+      - "traefik.http.services.idm.loadbalancer.server.port=443"
+      - "traefik.http.services.idm.loadbalancer.server.scheme=https"
+      - "traefik.http.routers.idm.tls=true"
+    extra_hosts:
+      - "auth.jres.tuto:10.10.10.40"
+      - "manager.jres.tuto:10.10.10.40"
+      - "manager-api.jres.tuto:10.10.10.40"
+      - "test-sp.jres.tuto:10.10.10.40"
+      - "comptes.jres.tuto:10.10.10.40"
+      - "ldap.jres.tuto:10.10.10.50"
+      - "mailpit.jres.tuto:10.10.10.60"
+    networks:
+      traefik-public:
+        ipv4_address: 10.10.10.50
+
+
+
+  test-sp:
+    env_file: ./environnement
+    container_name: test-sp
+    image: docker-test-sp:demo
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.test-sp.rule=HostRegexp(`^(test-sp|test-2fa).jres.tuto`)"
+      - "traefik.http.routers.test-sp.entrypoints=websecure"
+      - "traefik.http.services.test-sp.loadbalancer.server.port=443"
+      - "traefik.http.services.test-sp.loadbalancer.server.scheme=https"
+      - "traefik.http.routers.test-sp.tls=true"
+#    volumes:
+#      - ./data/test-sp/apache2:/etc/apache2
+
+
+    networks:
+      traefik-public:
+        ipv4_address: 10.10.10.20
+    extra_hosts:
+      - "auth.jres.tuto:10.10.10.40"
+      - "manager.jres.tuto:10.10.10.40"
+      - "test-sp.jres.tuto:10.10.10.40"
+      - "comptes.jres.tuto:10.10.10.40"
+      - "ldap.jres.tuto:10.10.10.50"
+      - "mailpit.jres.tuto:10.10.10.60"
+
+  lemonldap-ng:
+    container_name: lemonldap
+    image: lemonldapng/lemonldap-ng
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.am.rule=HostRegexp(`^(manager|manager-api|auth|test1|test2).jres.tuto$`)"
+      - "traefik.http.services.am.loadbalancer.server.port=443"
+      - "traefik.http.routers.am.entrypoints=websecure"
+      - "traefik.http.routers.am.tls=true"
+      - "traefik.http.services.am.loadbalancer.server.scheme=https"
+
+    env_file: ./environnement
+
+    networks:
+      traefik-public:
+        ipv4_address: 10.10.10.10
+    extra_hosts:
+      - "auth.jres.tuto:10.10.10.40"
+      - "manager.jres.tuto:10.10.10.40"
+      - "test-sp.jres.tuto:10.10.10.40"
+      - "comptes.jres.tuto:10.10.10.40"
+      - "ldap.jres.tuto:10.10.10.50"
+      - "mailpit.jres.tuto:10.10.10.60"
+      - "manager-api.jres.tuto:10.10.10.40"
+
+    restart: unless-stopped
+
+  mailpit:
+    image: axllent/mailpit
+    container_name: mailpit
+    restart: unless-stopped
+    volumes:
+      - ./data/mailtpit:/data
+    ports:
+      - 8025:8025
+      - 1025:1025
+    environment:
+      MP_MAX_MESSAGES: 5000
+      MP_DATABASE: /data/mailpit.db
+      MP_SMTP_AUTH_ACCEPT_ANY: 1
+      MP_SMTP_AUTH_ALLOW_INSECURE: 1
+      MP_WEBROOT: mailpit
+    extra_hosts:
+      - "auth.jres.tuto:10.10.10.40"
+      - "manager.jres.tuto:10.10.10.40"
+      - "test-sp.jres.tuto:10.10.10.40"
+      - "comptes.jres.tuto:10.10.10.40"
+      - "ldap.jres.tuto:10.10.10.50"
+      - "mailpit.jres.tuto:10.10.10.60"
+    networks:
+      traefik-public:
+        ipv4_address: 10.10.10.60
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.mailpit.rule=Host(`mailpit.jres.tuto`)"
+# && PathPrefix(`/mailpit`)"
+      - "traefik.http.services.mailpit.loadbalancer.server.port=8025"
+      - "traefik.http.routers.mailpit.entrypoints=websecure"
+      #- "traefik.http.routers.mailpit.tls=true"
+      #- "traefik.http.services.mailpit.loadbalancer.server.scheme=https"
+
+
+networks:
+  traefik-public:
+    name: traefik-public
+    ipam:
+      config:
+      - subnet: 10.10.10.0/24
+        gateway: 10.10.10.1
+
+volumes:
+  llng-etc:
+  llng-var-conf:
+  test-sp:

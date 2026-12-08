@@ -1,0 +1,65 @@
+  {
+    "confKey": "test-saml",
+    "options": {
+      "enableIDPInitiatedURL": 0,
+      "signSLOMessage": -1,
+      "checkSSOMessageSignature": 1,
+      "activation": 1,
+      "encryptionMode": "none",
+      "signSSOMessage": -1,
+      "notOnOrAfterTimeout": 72000,
+      "forceUTF8": 1,
+      "oneTimeUse": 0,
+      "sessionNotOnOrAfterTimeout": 72000,
+      "checkSLOMessageSignature": 1
+    },
+    "macros": {},
+    "metadata": METADATALEMON,
+    "exportedAttributes": {
+      "groups": {
+        "friendlyName": "eduPersonAffiliation",
+        "name": "urn:oid:1.3.6.1.4.1.5923.1.1.1.1",
+        "mandatory": "false"
+      },
+      "key_cn": {
+        "friendlyName": "cn",
+        "name": "urn:oid:2.5.4.3",
+        "mandatory": "false"
+      },
+      "groups": {
+        "friendlyName": "eduPersonAffiliation",
+        "name": "urn:oid:1.3.6.1.4.1.5923.1.1.1.1",
+        "mandatory": "false"
+      },
+      "key_mail": {
+        "friendlyName": "mail",
+        "name": "urn:oid:0.9.2342.19200300.100.1.3",
+        "mandatory": "false"
+      },
+      "key_sn": {
+        "friendlyName": "sn",
+        "name": "urn:oid:2.5.4.10",
+        "mandatory": "false"
+      },
+      "key_description": {
+        "friendlyName": "description",
+        "name": "urn:oid:2.5.4.13",
+        "mandatory": "false"
+      },
+      "key_givenName": {
+        "friendlyName": "givenName",
+        "name": "urn:oid:2.5.4.42",
+        "mandatory": "false"
+      },
+      "key_uid": {
+        "friendlyName": "uid",
+        "name": "urn:oid:0.9.2342.19200300.100.1.1",
+        "mandatory": "false"
+      },
+      "key_supannEntiteAffectation": {
+        "friendlyName": "supannEntiteAffectation",
+        "name": "urn:oid:1.3.6.1.4.1.7135.1.2.1.8",
+        "mandatory": "false"
+      }
+    }
+  }

@@ -1,0 +1,30 @@
+{
+  "attrs": {
+    "user": {
+      "cn": "droid C3PO",
+      "sn": "C3PO",
+      "initials": "C",
+      "givenName": "droid",
+      "description": "Bavard, un poil pénible...",
+      "uid": "c3po",
+      "userPassword": "c3po",
+      "displayName": "C3PO Droid",
+      "o": "ANDROID"
+      },
+    "mailAccount":{
+      "mail": "c3po@fusion.tuto.jres"
+      },
+    "supannAccount":{
+      "supannEntiteAffectationPrincipale": "ALLIANCE",
+      "supannEntiteAffectation": ["ALLIANCE"],
+      "supannTypeEntiteAffectation": ["{SUPANN}S238"]
+      },
+    "userRoles": {
+      "groupsMembership": [ "cn=robot,ou=groups,dc=jres,dc=tuto"]
+      },
+    "personalInfo":{
+      "fdNickName": ["6PO" ]
+    }
+  }
+}
+

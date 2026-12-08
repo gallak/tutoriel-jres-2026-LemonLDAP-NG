@@ -1,0 +1,2 @@
+groups:
+  sso-admin: "$uid eq 'dwho' or $key_uid eq 'fd-admin'"

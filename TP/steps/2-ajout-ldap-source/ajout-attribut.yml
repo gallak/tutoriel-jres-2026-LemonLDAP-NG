@@ -1,0 +1,10 @@
+ldapExportedVars:
+  key_uid: "uid"
+  key_cn: "cn"
+  key_sn: "sn"
+  key_mobile: "mobile"
+  key_mail: "mail"
+  key_givenName: "givenName"
+  key_description: "description"
+  key_supannEntiteAffectation: "supannEntiteAffectation"
+  key_supannTypeEntiteAffectation: "supannTypeEntiteAffectation"

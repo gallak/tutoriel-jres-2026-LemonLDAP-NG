@@ -1,0 +1,10 @@
+locationRules:
+  auth.jres.tuto:
+    '(?#checkUser)^/checkuser': "inGroup(\"sso-admin\")"
+    '(?#errors)^/lmerror/': "accept"
+    'default': 'accept'
+  manager.jres.tuto:
+    '(?#Configuration)^/(.*?\.(fcgi|psgi)/)?(manager\.html|confs|prx/|$)': "inGroup(\"sso-admin\")"
+    '(?#Notifications)/(.*?\.(fcgi|psgi)/)?notifications': "inGroup(\"sso-admin\")"
+    '(?#Sessions)/(.*?\.(fcgi|psgi)/)?sessions': "inGroup(\"sso-admin\")"
+    'default': "inGroup(\"sso-admin\")"
